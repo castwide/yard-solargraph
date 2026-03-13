@@ -7,6 +7,7 @@ Gem::Specification.new do |spec|
   spec.version = YARD::Solargraph::VERSION
   spec.authors = ['Fred Snyder']
   spec.email = ['fsnyder@castwide.com']
+  spec.license = 'MIT'
 
   spec.summary = 'A YARD extension for documenting Solargraph tags.'
   # spec.description = "TODO: Write a longer description or delete this line."
